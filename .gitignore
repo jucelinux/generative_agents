@@ -100,3 +100,19 @@ ENV/
 
 # Rope project settings
 .ropeproject
+
+# ---------------------------------------------------------------------------
+# Modern stack (Node / TypeScript monorepo)
+# ---------------------------------------------------------------------------
+node_modules/
+apps/**/dist/
+packages/**/dist/
+tools/**/dist/
+*.tsbuildinfo
+.vite/
+apps/web/dist/
+# local env files (keep the .example ones)
+.env
+.env.local
+apps/**/.env
+apps/**/.env.local
