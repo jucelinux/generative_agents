@@ -1,0 +1,20 @@
+{
+  "name": "generative-agents-modern",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Modernized port of Generative Agents (Park et al., 2023): Mastra backend + React/Vite/Phaser frontend, running locally on Ollama.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "dev:web": "pnpm --filter @ga/web dev",
+    "dev:backend": "pnpm --filter @ga/backend dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
