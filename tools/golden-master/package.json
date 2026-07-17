@@ -1,0 +1,16 @@
+{
+  "name": "@ga/golden-master",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "parity": "node --import tsx pathfinding-parity.ts"
+  },
+  "dependencies": {
+    "@ga/sim-core": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

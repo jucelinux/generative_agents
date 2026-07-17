@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@ga/schemas": "workspace:*",
+    "@ga/sim-core": "workspace:*",
     "phaser": "^3.80.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
